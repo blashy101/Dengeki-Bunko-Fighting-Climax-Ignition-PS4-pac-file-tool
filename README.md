@@ -5,4 +5,5 @@ Python script for extracting/repacking .pac files found in Dengeki Bunko Fightin
 Use with:
 
 python pactool.py filename.pac --extract extracted_files
+
 python pactool.py filename.pac --repack extracted_files --output filename.pac.new
